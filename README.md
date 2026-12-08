@@ -1,66 +1,45 @@
-# Hey there,
+# Rakesh Navale
 
-Experienced Software Engineer at Microsoft · Washington
+**Software engineer building reliable AI systems, MCP assurance tooling, and developer platforms.**
 
-10+ years shipping developer platforms and distributed systems. Currently focused on LLM-powered developer experiences — agentic orchestration, RAG, MCP, and cloud dev environments at scale.
+Microsoft · Seattle, Washington
 
-[![Blog](https://img.shields.io/badge/Blog-navalerakesh.github.io-333?style=flat&logo=github)](https://navalerakesh.github.io/blog/)
+I have spent more than a decade shipping developer platforms and distributed systems. My current work centers on agent orchestration, evaluation, Model Context Protocol infrastructure, and the engineering boundaries between probabilistic models and deterministic software.
 
----
+[![Website](https://img.shields.io/badge/Website-1b1e1a?style=flat-square&logo=github&logoColor=white)](https://navalerakesh.github.io/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme)
+[![Writing](https://img.shields.io/badge/Writing-56624f?style=flat-square&logo=rss&logoColor=white)](https://navalerakesh.github.io/writing/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakeshnavale/)
 
-## What I Work On
+## Current Focus
 
-- **Agentic AI & Multi-Agent Orchestration** — Autonomous workflows, CLI-driven agents, RAG, semantic search, Copilot integrations
-- **MCP Validation & Compliance** — Protocol compliance, security posture, trust-level assessment for MCP servers
-- **Cloud Developer Environments** — Linux/Windows code-ready VMs, automated provisioning, CLI lifecycle management
-- **Developer Tooling** — VS Code extensions, CLI tools, AI-powered platform applications
+- **Agent systems and orchestration** — Reliable multi-agent workflows, context management, evaluation, and bounded execution.
+- **MCP validation and assurance** — Protocol conformance, security evidence, operational readiness, and automation-friendly reporting.
+- **Developer platforms** — CLI tooling, cloud development environments, observability, and AI-assisted engineering workflows.
 
----
+## Selected Open Source
 
-## Open Source
+### [MCPVal](https://github.com/navalerakesh/mcp-validation-security)
 
-<table>
-<tr>
-<td width="120" align="center">
-<a href="https://github.com/navalerakesh/mcp-validation-security">
-<img src="https://raw.githubusercontent.com/navalerakesh/mcp-validation-security/main/assets/mcpval-icon.png" width="64" />
-</a>
-</td>
-<td>
-<strong><a href="https://github.com/navalerakesh/mcp-validation-security">MCP Validator</a></strong> — CLI tool that validates MCP servers for protocol compliance, security posture, and AI safety — assigning a trust level from L1 to L5.<br/>
-<sub><a href="https://www.nuget.org/packages/McpVal">NuGet</a> · <a href="https://www.npmjs.com/package/mcpval-localmcp">npm</a> · <a href="https://github.com/navalerakesh/mcp-validation-security">Source</a></sub>
-</td>
-</tr>
-<tr>
-<td width="120" align="center">
-<a href="https://github.com/navalerakesh/EventMonitor.Windows">
-<img src="https://raw.githubusercontent.com/navalerakesh/EventMonitor.Windows/refs/heads/main/assets/icon.svg" width="64" />
-</a>
-</td>
-<td>
-<strong><a href="https://github.com/navalerakesh/EventMonitor.Windows">EventMonitor.Windows</a></strong> — Real-time, event-driven Windows security monitoring module for PowerShell 7.4+. Built for visibility into system activity as agentic bots and automation become the norm.<br/>
-<sub><a href="https://www.powershellgallery.com/packages/EventMonitor.Windows">PSGallery</a> · <a href="https://github.com/navalerakesh/EventMonitor.Windows">Source</a></sub>
-</td>
-</tr>
-</table>
+Evidence-led validation for MCP protocol conformance, security assurance, operational readiness, and CI/reporting workflows.
 
----
+[NuGet](https://www.nuget.org/packages/McpVal) · [npm](https://www.npmjs.com/package/mcpval-localmcp) · [Releases](https://github.com/navalerakesh/mcp-validation-security/releases)
 
-**M.S. Computer Science** — University of Southern California
+### [EventMonitor.Windows](https://github.com/navalerakesh/EventMonitor.Windows)
 
-**B.E. Computer Science** — University of Pune
+Event-driven Windows security monitoring for PowerShell 7.4+, with structured telemetry for automation and agent workflows.
 
----
+[PowerShell Gallery](https://www.powershellgallery.com/packages/EventMonitor.Windows) · [Releases](https://github.com/navalerakesh/EventMonitor.Windows/releases)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/rakeshnavale)
-[![Website](https://img.shields.io/badge/Website-navalerakesh.github.io-333?style=flat-square&logo=github)](https://navalerakesh.github.io)
+## Selected Writing
 
----
+- [**Passing MCP Conformance Is Not Enough**](https://navalerakesh.github.io/blog/2026/11/28/passing-mcp-conformance-is-not-enough/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=featured_writing) — What controlled authorization, incomplete-operation, and reporting experiments established in MCPVal 3.0.0.
+- [**Schemas Enforce Shape, Not Truth**](https://navalerakesh.github.io/blog/2026/09/18/schemas-enforce-shape-not-truth/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=featured_writing) — A controlled study of structured output, executable constraints, and repair feedback.
+- [**Designing Input Guardrails for Multi-Agent LLM Orchestration**](https://navalerakesh.github.io/blog/2026/03/12/input-guardrails-multi-agent-orchestration/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=featured_writing) — Layered controls for user, retrieval, tool, MCP, and inter-agent boundaries.
 
-<p align="right">
-  <b>Rakesh Navale</b>
-</p>
+[More technical writing →](https://navalerakesh.github.io/writing/?utm_source=github&utm_medium=profile&utm_campaign=profile_readme&utm_content=all_writing)
 
-<p align="center">
-  <i>⭐ Building for the future, one commit at a time</i>
-</p>
+## Background
+
+**M.S. Computer Science**, University of Southern California
+
+**B.E. Computer Science**, University of Pune
